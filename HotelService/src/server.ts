@@ -26,20 +26,7 @@ app.use(genericErrorHandler);
 app.listen(serverConfig.PORT, () => {
     logger.info(`Server is running on port ${serverConfig.PORT}`);
     logger.info('yooooo');
-    
-//          (async function i(){
-//    const obj = {
-//         name : "adnan",
-//         age :18
-//     }
-//      const schema = z.object({
-//         name:z.string(),
-//         age:z.number().int().positive()
-//      })
 
-//      console.log(schema.parse(obj))
-//     })();
-    
    
 })
 
