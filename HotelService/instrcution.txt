@@ -1,0 +1,13 @@
+ npm i express
+  -D ts-node 
+ -D @types/express @types/node 
+ -D  nodemon
+ -D typescript
+ npx  tsc --init to create tsconfig.json
+
+
+ // to ways of compilation 
+ 1- npx ts-node src/server.ts  // dircet compile and run 
+
+ 2- npx tsc 
+ node dist/server.js
